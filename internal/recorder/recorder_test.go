@@ -161,7 +161,7 @@ func TestRecordsBothParticipantsAndUploads(t *testing.T) {
 	}
 	time.Sleep(4 * time.Second)
 	mgr.Stop(42)
-	if atomic.LoadInt32(&a.got) < 50 || atomic.LoadInt32(&b.got) < 50 {
+	if atomic.LoadInt32(&a.got) < 10 || atomic.LoadInt32(&b.got) < 10 {
 		t.Fatalf("оповещение не дошло: a=%d b=%d пакетов", a.got, b.got)
 	}
 

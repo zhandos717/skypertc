@@ -28,7 +28,7 @@ import (
 	"webrtc/internal/config"
 )
 
-// Оповещение «разговор записывается»: Opus в Ogg, одна страница на пакет в 20 мс (ffmpeg -page_duration 20000).
+// Сигнал о начале записи (короткий бип): Opus в Ogg, одна страница на пакет в 20 мс (ffmpeg -page_duration 20000).
 //
 //go:embed announcement.ogg
 var announcementOgg []byte
